@@ -1,5 +1,5 @@
 import React from 'react';
-import { Layers, FileUp } from 'lucide-react';
+import { FileUp } from 'lucide-react';
 
 export default function InspectorHeader({
   fileName,
@@ -40,14 +40,8 @@ export default function InspectorHeader({
   return (
     <header className="app-header">
       <div className="header-brand">
-        <div className="brand-icon">
-          <Layers size={18} />
-        </div>
         <div>
-          <h1 className="brand-title">PDF Prepress Inspector</h1>
-          <div style={{ fontSize: '10px', color: 'var(--text-dim)' }}>
-            Client-Side Spot Color & Subtractive Overprint Preview Engine
-          </div>
+          <h1 className="brand-title">PDF Channels</h1>
         </div>
       </div>
 
