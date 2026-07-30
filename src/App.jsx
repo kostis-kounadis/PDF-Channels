@@ -13,6 +13,7 @@ export default function App() {
   const [focusedPlateId, setFocusedPlateId] = useState(null);
   const [zoom, setZoom] = useState(1.0);
   const [isLoading, setIsLoading] = useState(false);
+  const [unit, setUnit] = useState('mm');
 
   // Handle PDF ArrayBuffer local file load
   const handleFileSelected = async (name, arrayBuffer) => {
@@ -64,6 +65,8 @@ export default function App() {
         pdfWidth={pdfData?.width}
         pdfHeight={pdfData?.height}
         onResetDocument={handleResetDocument}
+        unit={unit}
+        onUnitChange={setUnit}
       />
 
       <div className="main-workspace">
